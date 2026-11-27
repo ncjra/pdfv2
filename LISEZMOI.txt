@@ -1,0 +1,32 @@
+OPTIMISEUR PDF
+==============
+
+Réduit la taille de vos PDF en gardant une bonne qualité.
+Aucun logiciel extérieur n'est nécessaire (plus besoin de Ghostscript).
+
+MODES
+  • Sans perte ............ structure nettoyée, images intactes
+  • Haute qualité ......... images ≤ 300 ppp, JPEG 90  (impression)
+  • Équilibré (défaut) .... images ≤ 200 ppp, JPEG 85
+  • Écran / e-mail ........ images ≤ 150 ppp, JPEG 75
+  • Compression maximale .. images ≤  96 ppp, JPEG 60
+  + option « Images en niveaux de gris »
+
+Le texte et les dessins vectoriels ne sont jamais dégradés. Les couleurs
+CMJN (impression) et la transparence sont conservées. Si le résultat est
+plus lourd que l'original, l'original est simplement copié.
+
+CRÉER L'EXÉCUTABLE (une seule fois)
+  Windows      : double-cliquer sur construire_windows.bat
+                 → dist\Optimiseur PDF.exe
+  macOS/Linux  : bash construire_mac_linux.sh
+                 → dist/Optimiseur PDF(.app)
+
+  Cette étape demande Python 3.9+ uniquement sur la machine qui construit.
+  L'exécutable obtenu se copie ensuite sur n'importe quel ordinateur du
+  même système et se lance directement, sans rien installer.
+
+  Sans Python du tout : déposer ce dossier sur GitHub ; les exécutables
+  Windows et macOS sont générés automatiquement (onglet « Actions »).
+
+  macOS : au premier lancement, clic droit → Ouvrir (application non signée).
